@@ -2,14 +2,19 @@
   "Title": "Dropout",
   "Type": "game",
   "Org": "waypoint",
+  "OrgTitle": null,
   "Ident": "dropout",
   "Schema": 1,
   "IncludeSourceFiles": false,
   "Resources": "/textures/*",
+  "PublishUsedAssetsOnly": false,
   "PackageReferences": [],
   "EditorReferences": null,
   "Mounts": null,
   "IsStandaloneOnly": false,
+  "AI": {
+    "EnableMcpCommunication": true
+  },
   "Metadata": {
     "MaxPlayers": 64,
     "MinPlayers": 1,
@@ -42,6 +47,16 @@
         "unittest"
       ],
       "DistinctAssemblyReferences": []
-    }
+    },
+    "RecommendedMinPlayers": 2,
+    "RecommendedMaxPlayers": 12,
+    "Coop": false,
+    "Versus": true,
+    "WorkshopTags": [
+      "Competitive",
+      "Party",
+      "Physics"
+    ],
+    "WorkshopId": 3861540034
   }
 }
