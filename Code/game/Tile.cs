@@ -24,6 +24,8 @@ public sealed class Tile : Component, Component.ITriggerListener
 	// (flipped to a trigger on break). TriggerCollider detects step-on. Model is the
 	// renderer used for flash + depression bob (must be a child so we can move it
 	// without moving the colliders). TileRoot is the prefab root we destroy on fall.
+	// Use a shallow volume above the solid surface for the trigger: PlayerController
+	// lifts grounded feet by 1 unit, so a plane at that height can miss walking players.
 	[Property, Group( "References" )] public Collider SolidCollider { get; set; }
 	[Property, Group( "References" )] public Collider TriggerCollider { get; set; }
 	[Property, Group( "References" )] public ModelRenderer Model { get; set; }

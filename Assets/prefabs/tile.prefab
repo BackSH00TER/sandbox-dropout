@@ -125,16 +125,15 @@
         "OwnerTransfer": 1,
         "Components": [
           {
-            "__type": "Sandbox.PlaneCollider",
+            "__type": "Sandbox.BoxCollider",
             "__guid": "61128fb0-6a6c-4971-811f-e23e0bbded19",
             "__enabled": true,
             "Flags": 0,
-            "Center": "0,0,0",
+            "Center": "0,0,1",
             "ColliderFlags": 0,
             "Elasticity": null,
             "Friction": null,
             "IsTrigger": true,
-            "Normal": "0,0,1",
             "OnComponentDestroy": null,
             "OnComponentDisabled": null,
             "OnComponentEnabled": null,
@@ -146,7 +145,7 @@
             "OnTriggerEnter": null,
             "OnTriggerExit": null,
             "RollingResistance": null,
-            "Scale": "50,50",
+            "Scale": "50,50,4",
             "Static": true,
             "Surface": null,
             "SurfaceVelocity": "0,0,0"
@@ -188,7 +187,7 @@
               "_type": "component",
               "component_id": "61128fb0-6a6c-4971-811f-e23e0bbded19",
               "go": "d54d48dc-af53-4f68-a242-6aeda9b63b29",
-              "component_type": "PlaneCollider"
+              "component_type": "BoxCollider"
             },
             "WobbleAngle": 5,
             "WobbleSpeed": 25
