@@ -4,5 +4,6 @@
   "end": 0,
   "rate": 44100,
   "compress": false,
-  "bitrate": 256
+  "bitrate": 256,
+  "guid": "4b0c1305-d26c-4e37-a2e2-feec5f49fef0"
 }
